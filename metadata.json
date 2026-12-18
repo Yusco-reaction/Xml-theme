@@ -1,0 +1,6 @@
+{
+  "name": "Take Brand — Neon Store",
+  "description": "Neon dark-mode digital products and tech storefront featuring themes, templates, courses, watches, phones, laptops, and accessories with checkout and payment proof upload.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
